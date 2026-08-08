@@ -1,0 +1,393 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eebed8, #e933a3);
+    color: #3205d1;
+    line-height: 1.8;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+nav {
+    background: #da14a8;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 50px;
+}
+
+.logo {
+    color: rgb(203, 227, 255);
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #74b9ff;
+    color: white;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 80%;
+    max-width: 900px;
+
+    margin: 40px auto;
+
+    background: rgb(204, 239, 255);
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.2);
+
+    animation: fadeIn 1s ease;
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1 {
+    text-align: center;
+    color: #0984e3;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+h2 {
+    color: #3205d1;
+    font-size: 20px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+h3 {
+    color: #0984e3;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.profile {
+    display: block;
+
+    margin: 20px auto;
+
+    width: 220px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 6px solid #0984e3;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.3);
+
+    transition: 0.5s ease;
+}
+
+.profile:hover {
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   PARAGRAPH
+========================= */
+
+p {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   LISTS
+========================= */
+
+ul,
+ol {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+ol li {
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table,
+th,
+td {
+    border: 1px solid gray;
+}
+
+th {
+    background: #0984e3;
+    color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f5f6fa;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    display: block;
+
+    margin: 30px auto;
+
+    background: #0984e3;
+
+    color: white;
+
+    padding: 15px 35px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+
+    font-family: 'Poppins', sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.4s ease;
+
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background: #00b894;
+
+    transform: scale(1.08);
+
+    opacity: 0.9;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #2d3436;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+.socials {
+    margin-top: 8px;
+}
+
+.socials a {
+    color: #74b9ff;
+
+    text-decoration: none;
+
+    margin: 0 5px;
+
+    transition: 0.3s ease;
+}
+
+.socials a:hover {
+    color: white;
+}
+
+
+/* =========================
+   FADE-IN ANIMATION
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    nav ul li a {
+        display: block;
+    }
+
+    .container {
+        width: 95%;
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .profile {
+        width: 170px;
+        height: 170px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE DEVICES
+========================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 94%;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 15px;
+    }
+
+    .profile {
+        width: 140px;
+        height: 140px;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+}
+```
